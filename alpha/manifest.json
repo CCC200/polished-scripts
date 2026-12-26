@@ -1,0 +1,3094 @@
+{
+	"back/abra": {
+		"sig": "41d8927ad3cb7b5a",
+		"status": "verified"
+	},
+	"back/aerodactyl": {
+		"sig": "a34806d1f275d006",
+		"status": "verified"
+	},
+	"back/aipom": {
+		"sig": "697718159f8e2ed7",
+		"status": "verified"
+	},
+	"back/alakazam": {
+		"sig": "ace5b5f443b39dce",
+		"status": "verified"
+	},
+	"back/ambipom": {
+		"sig": "eff2cc4e551b30be",
+		"status": "verified"
+	},
+	"back/ampharos": {
+		"sig": "022aaa45dcf0258c",
+		"status": "verified"
+	},
+	"back/annihilape": {
+		"sig": "0c7ea8eb3209a205",
+		"status": "verified"
+	},
+	"back/arcanine_hisuian": {
+		"sig": "d83ec7ac861f77a8",
+		"status": "verified"
+	},
+	"back/arcanine_plain": {
+		"sig": "f828c307e09066b8",
+		"status": "verified"
+	},
+	"back/ariados": {
+		"sig": "c5d1f535e8836534",
+		"status": "verified"
+	},
+	"back/articuno_galarian": {
+		"sig": "e526cf9d96166897",
+		"status": "verified"
+	},
+	"back/articuno_plain": {
+		"sig": "0b08a87132751f12",
+		"status": "verified"
+	},
+	"back/azumarill": {
+		"sig": "382d08ff1c11327d",
+		"status": "verified"
+	},
+	"back/azurill": {
+		"sig": "ec04eba08b90bf85",
+		"status": "verified"
+	},
+	"back/bayleef": {
+		"sig": "dc1d86ca554977d5",
+		"status": "stale"
+	},
+	"back/beedrill": {
+		"sig": "cdeff8105f96d642",
+		"status": "verified"
+	},
+	"back/bellossom": {
+		"sig": "3f736014836dcd99",
+		"status": "verified"
+	},
+	"back/bellsprout": {
+		"sig": "2c09139856bcfd80",
+		"status": "verified"
+	},
+	"back/blastoise": {
+		"sig": "f35aadf0dc554d4a",
+		"status": "verified"
+	},
+	"back/blissey": {
+		"sig": "7914dbf17785c72a",
+		"status": "verified"
+	},
+	"back/bonsly": {
+		"sig": "550f41e5728ffef4",
+		"status": "verified"
+	},
+	"back/bulbasaur": {
+		"sig": "574cf497cd002b0e",
+		"status": "verified"
+	},
+	"back/butterfree": {
+		"sig": "085c54b2bbfbc6af",
+		"status": "verified"
+	},
+	"back/caterpie": {
+		"sig": "d457a1afd3a162b1",
+		"status": "verified"
+	},
+	"back/celebi": {
+		"sig": "4e3a6466bb0bfff8",
+		"status": "verified"
+	},
+	"back/chansey": {
+		"sig": "ac1f503850ad841a",
+		"status": "verified"
+	},
+	"back/charizard": {
+		"sig": "cfda1b7064ba33ab",
+		"status": "verified"
+	},
+	"back/charmander": {
+		"sig": "3885b6c0f25d69f8",
+		"status": "verified"
+	},
+	"back/charmeleon": {
+		"sig": "98e02c9d70bd9076",
+		"status": "verified"
+	},
+	"back/chikorita": {
+		"sig": "ba10cd9563bbea70",
+		"status": "verified"
+	},
+	"back/chinchou": {
+		"sig": "0c983229e21fa7f0",
+		"status": "verified"
+	},
+	"back/clefable": {
+		"sig": "ebd27f6d77709886",
+		"status": "stale"
+	},
+	"back/clefairy": {
+		"sig": "e1ac1a4a42fffda8",
+		"status": "verified"
+	},
+	"back/cleffa": {
+		"sig": "45332a269e87e289",
+		"status": "verified"
+	},
+	"back/clodsire": {
+		"sig": "adb74d28c6a99f41",
+		"status": "verified"
+	},
+	"back/cloyster": {
+		"sig": "f12a9b859c9ca52b",
+		"status": "verified"
+	},
+	"back/corsola_galarian": {
+		"sig": "058b4b633672a1fa",
+		"status": "verified"
+	},
+	"back/corsola_plain": {
+		"sig": "f217d9f03903f962",
+		"status": "verified"
+	},
+	"back/crobat": {
+		"sig": "1f23ac2460345975",
+		"status": "verified"
+	},
+	"back/croconaw": {
+		"sig": "9704018ffe46a667",
+		"status": "verified"
+	},
+	"back/cubone": {
+		"sig": "9b684976f12022c9",
+		"status": "verified"
+	},
+	"back/cursola": {
+		"sig": "b2474ee52747008b",
+		"status": "verified"
+	},
+	"back/cyndaquil": {
+		"sig": "9d1a7013b4c0e1e3",
+		"status": "verified"
+	},
+	"back/delibird": {
+		"sig": "5223b2596d697fcb",
+		"status": "stale"
+	},
+	"back/dewgong": {
+		"sig": "e71200d43a55a1c2",
+		"status": "verified"
+	},
+	"back/diglett_alolan": {
+		"sig": "b369d49521a86300",
+		"status": "verified"
+	},
+	"back/diglett_plain": {
+		"sig": "f75b680ca1043ab0",
+		"status": "verified"
+	},
+	"back/ditto": {
+		"sig": "76d0a936d21f6876",
+		"status": "verified"
+	},
+	"back/dodrio": {
+		"sig": "e69a17663d705112",
+		"status": "verified"
+	},
+	"back/doduo": {
+		"sig": "2c1a93c5c6b3c449",
+		"status": "verified"
+	},
+	"back/donphan": {
+		"sig": "d0f23d7ac45bea51",
+		"status": "verified"
+	},
+	"back/dragonair": {
+		"sig": "394ff4fa7cc56381",
+		"status": "stale"
+	},
+	"back/dragonite": {
+		"sig": "2df769d367613695",
+		"status": "verified"
+	},
+	"back/dratini": {
+		"sig": "81caa2bf549aeb77",
+		"status": "stale"
+	},
+	"back/drowzee": {
+		"sig": "c74d96cd9618b222",
+		"status": "stale"
+	},
+	"back/dudunsparce_two_segment": {
+		"sig": "3317bc1285ceffa1",
+		"status": "stale"
+	},
+	"back/dugtrio_alolan": {
+		"sig": "dd175562e6bb4d28",
+		"status": "stale"
+	},
+	"back/dugtrio_plain": {
+		"sig": "057709df9b7cfe67",
+		"status": "verified"
+	},
+	"back/dunsparce": {
+		"sig": "740cb7ad1c4dd07a",
+		"status": "verified"
+	},
+	"back/eevee": {
+		"sig": "cf5c7eaa124c4a96",
+		"status": "verified"
+	},
+	"back/ekans": {
+		"sig": "45bb361b55de4a3e",
+		"status": "verified"
+	},
+	"back/electabuzz": {
+		"sig": "28d1bc93d46994fa",
+		"status": "stale"
+	},
+	"back/electivire": {
+		"sig": "a40594ba9a403066",
+		"status": "verified"
+	},
+	"back/electrode_hisuian": {
+		"sig": "445976a742aec369",
+		"status": "verified"
+	},
+	"back/electrode_plain": {
+		"sig": "4339ee4071d542b1",
+		"status": "verified"
+	},
+	"back/elekid": {
+		"sig": "7fce4b06fff5a249",
+		"status": "verified"
+	},
+	"back/entei": {
+		"sig": "d92ef80146ed6c3a",
+		"status": "verified"
+	},
+	"back/espeon": {
+		"sig": "20fc2c155f555b4d",
+		"status": "verified"
+	},
+	"back/exeggcute": {
+		"sig": "45d4b822467e3687",
+		"status": "verified"
+	},
+	"back/exeggutor_alolan": {
+		"sig": "eaccd220f7702867",
+		"status": "verified"
+	},
+	"back/exeggutor_plain": {
+		"sig": "075d6553edfd4047",
+		"status": "verified"
+	},
+	"back/farfetch_d_galarian": {
+		"sig": "1cfcab753161d7d8",
+		"status": "verified"
+	},
+	"back/farfetch_d_plain": {
+		"sig": "f68ed5a0881781be",
+		"status": "verified"
+	},
+	"back/farigiraf": {
+		"sig": "4be1a39c2e31fd49",
+		"status": "verified"
+	},
+	"back/fearow": {
+		"sig": "73a489f029a23711",
+		"status": "verified"
+	},
+	"back/feraligatr": {
+		"sig": "fd779fea863d95d6",
+		"status": "verified"
+	},
+	"back/flaaffy": {
+		"sig": "f630ce08877ba028",
+		"status": "verified"
+	},
+	"back/flareon": {
+		"sig": "fbda9d508c02a137",
+		"status": "verified"
+	},
+	"back/forretress": {
+		"sig": "013216e5370dbaa0",
+		"status": "verified"
+	},
+	"back/furret": {
+		"sig": "dadb9066acd0722f",
+		"status": "verified"
+	},
+	"back/gastly": {
+		"sig": "4337b3562ad7d07c",
+		"status": "stale"
+	},
+	"back/gengar": {
+		"sig": "793e959f33c6ed29",
+		"status": "verified"
+	},
+	"back/geodude_alolan": {
+		"sig": "440f98231554d31a",
+		"status": "verified"
+	},
+	"back/geodude_plain": {
+		"sig": "32efa14a7b2de048",
+		"status": "verified"
+	},
+	"back/girafarig": {
+		"sig": "e01ac73712f26528",
+		"status": "verified"
+	},
+	"back/glaceon": {
+		"sig": "0d23bacb22217a76",
+		"status": "verified"
+	},
+	"back/gligar": {
+		"sig": "f1fa594d8325133e",
+		"status": "verified"
+	},
+	"back/gliscor": {
+		"sig": "c2134815c740ed15",
+		"status": "verified"
+	},
+	"back/gloom": {
+		"sig": "5676da53b26712c9",
+		"status": "verified"
+	},
+	"back/golbat": {
+		"sig": "0d4a5a675918a15e",
+		"status": "verified"
+	},
+	"back/goldeen": {
+		"sig": "b75681171e62d33f",
+		"status": "verified"
+	},
+	"back/golduck": {
+		"sig": "0881029fe7a97d90",
+		"status": "verified"
+	},
+	"back/golem_alolan": {
+		"sig": "1e0f83c564428d82",
+		"status": "verified"
+	},
+	"back/golem_plain": {
+		"sig": "d74ffbb7f299b3a9",
+		"status": "verified"
+	},
+	"back/granbull": {
+		"sig": "6093b8efdb3fdec8",
+		"status": "stale"
+	},
+	"back/graveler_alolan": {
+		"sig": "725c0c6f7fac0d53",
+		"status": "verified"
+	},
+	"back/graveler_plain": {
+		"sig": "725c0c6f7fac0d53",
+		"status": "verified"
+	},
+	"back/grimer_alolan": {
+		"sig": "7ac6171c86a1bd02",
+		"status": "verified"
+	},
+	"back/grimer_plain": {
+		"sig": "95a610ebbc8471e8",
+		"status": "verified"
+	},
+	"back/growlithe_hisuian": {
+		"sig": "2091533cc715fc46",
+		"status": "verified"
+	},
+	"back/growlithe_plain": {
+		"sig": "1dc45ad0c0cff25b",
+		"status": "verified"
+	},
+	"back/gyarados_plain": {
+		"sig": "34e85665cf1822ff",
+		"status": "verified"
+	},
+	"back/gyarados_red": {
+		"sig": "34e85665cf1822ff",
+		"status": "verified"
+	},
+	"back/happiny": {
+		"sig": "a531a5b5cb377f9d",
+		"status": "verified"
+	},
+	"back/haunter": {
+		"sig": "9e72333c64febb83",
+		"status": "verified"
+	},
+	"back/heracross": {
+		"sig": "8cd51b4c2f94f56b",
+		"status": "verified"
+	},
+	"back/hitmonchan": {
+		"sig": "3b62990901e2ca39",
+		"status": "verified"
+	},
+	"back/hitmonlee": {
+		"sig": "ea03c900fb0182b5",
+		"status": "verified"
+	},
+	"back/hitmontop": {
+		"sig": "00d9141bf5cf60eb",
+		"status": "verified"
+	},
+	"back/ho_oh": {
+		"sig": "9b7e719989ebd50b",
+		"status": "verified"
+	},
+	"back/honchkrow": {
+		"sig": "389943ad9c74a03a",
+		"status": "verified"
+	},
+	"back/hoothoot": {
+		"sig": "1201f861c90921cb",
+		"status": "verified"
+	},
+	"back/hoppip": {
+		"sig": "0b7f0bda164b6ae0",
+		"status": "stale"
+	},
+	"back/horsea": {
+		"sig": "ddaef5e0263aa67e",
+		"status": "verified"
+	},
+	"back/houndoom": {
+		"sig": "c77cf09671b3f16a",
+		"status": "verified"
+	},
+	"back/houndour": {
+		"sig": "e7c965059b9ea17a",
+		"status": "verified"
+	},
+	"back/hypno": {
+		"sig": "24b6f444a68f1c15",
+		"status": "verified"
+	},
+	"back/igglybuff": {
+		"sig": "1c5e355bbceceb3a",
+		"status": "verified"
+	},
+	"back/ivysaur": {
+		"sig": "4c8506b54421d4bc",
+		"status": "verified"
+	},
+	"back/jigglypuff": {
+		"sig": "3d271b130c43fe91",
+		"status": "verified"
+	},
+	"back/jolteon": {
+		"sig": "d8689aecb385dc55",
+		"status": "verified"
+	},
+	"back/jumpluff": {
+		"sig": "9280da47bc28ebba",
+		"status": "verified"
+	},
+	"back/jynx": {
+		"sig": "4aadf1a4a4b40492",
+		"status": "verified"
+	},
+	"back/kabuto": {
+		"sig": "126bf6caeeb007e9",
+		"status": "verified"
+	},
+	"back/kabutops": {
+		"sig": "7e6f9655d9fddc4a",
+		"status": "stale"
+	},
+	"back/kadabra": {
+		"sig": "d78669c91d22cdac",
+		"status": "verified"
+	},
+	"back/kakuna": {
+		"sig": "552a11c804bac26e",
+		"status": "verified"
+	},
+	"back/kangaskhan": {
+		"sig": "f6edaff5b84f15a1",
+		"status": "verified"
+	},
+	"back/kingdra": {
+		"sig": "d1dda7baf2af5bef",
+		"status": "verified"
+	},
+	"back/kingler": {
+		"sig": "47bd075410c30c30",
+		"status": "stale"
+	},
+	"back/kleavor": {
+		"sig": "040b5273c4f854f0",
+		"status": "verified"
+	},
+	"back/koffing": {
+		"sig": "87a2442f32f6bc13",
+		"status": "stale"
+	},
+	"back/krabby": {
+		"sig": "462b28b885e72b24",
+		"status": "verified"
+	},
+	"back/lanturn": {
+		"sig": "f8c68fad73526d4b",
+		"status": "verified"
+	},
+	"back/lapras": {
+		"sig": "4d902d0a34b00909",
+		"status": "verified"
+	},
+	"back/larvitar": {
+		"sig": "aa74e6f3da029247",
+		"status": "verified"
+	},
+	"back/leafeon": {
+		"sig": "130d5668c2df6387",
+		"status": "stale"
+	},
+	"back/ledian": {
+		"sig": "ca79f75005585d0e",
+		"status": "stale"
+	},
+	"back/ledyba": {
+		"sig": "4c24469dc22ca359",
+		"status": "verified"
+	},
+	"back/lickilicky": {
+		"sig": "2bb30cfbd66068e9",
+		"status": "verified"
+	},
+	"back/lickitung": {
+		"sig": "3388e58fadf48078",
+		"status": "verified"
+	},
+	"back/lugia": {
+		"sig": "d768aa1c7ba6f417",
+		"status": "verified"
+	},
+	"back/machamp": {
+		"sig": "6a661fc37f2d346b",
+		"status": "verified"
+	},
+	"back/machoke": {
+		"sig": "b62395ec965c2cf9",
+		"status": "verified"
+	},
+	"back/machop": {
+		"sig": "d37a38ba6c818011",
+		"status": "verified"
+	},
+	"back/magby": {
+		"sig": "a685c635049d50de",
+		"status": "verified"
+	},
+	"back/magcargo": {
+		"sig": "1decbb3c1d5af844",
+		"status": "verified"
+	},
+	"back/magikarp_bubbles": {
+		"sig": "d1fffd217f84a503",
+		"status": "verified"
+	},
+	"back/magikarp_calico1": {
+		"sig": "121d7bd5bddc9b28",
+		"status": "verified"
+	},
+	"back/magikarp_calico2": {
+		"sig": "005dfba221274960",
+		"status": "verified"
+	},
+	"back/magikarp_calico3": {
+		"sig": "bf1b2f562f4143a3",
+		"status": "verified"
+	},
+	"back/magikarp_dapples": {
+		"sig": "0082b4d8d9228b90",
+		"status": "verified"
+	},
+	"back/magikarp_diamonds": {
+		"sig": "4daedfd38ada4f09",
+		"status": "stale"
+	},
+	"back/magikarp_forehead1": {
+		"sig": "95b648b988d45f61",
+		"status": "verified"
+	},
+	"back/magikarp_forehead2": {
+		"sig": "b5d87261deddb06d",
+		"status": "verified"
+	},
+	"back/magikarp_mask1": {
+		"sig": "2d08b4f72dbdbe56",
+		"status": "verified"
+	},
+	"back/magikarp_mask2": {
+		"sig": "ad246006b5a86920",
+		"status": "verified"
+	},
+	"back/magikarp_orca": {
+		"sig": "4995f914df2d0ce0",
+		"status": "verified"
+	},
+	"back/magikarp_patches": {
+		"sig": "d327d917789c97ce",
+		"status": "stale"
+	},
+	"back/magikarp_plain": {
+		"sig": "3b58f8591d8640ed",
+		"status": "verified"
+	},
+	"back/magikarp_raindrop": {
+		"sig": "1b84a4bc7f7f169e",
+		"status": "verified"
+	},
+	"back/magikarp_saucy": {
+		"sig": "e4b68df0b27cbe64",
+		"status": "verified"
+	},
+	"back/magikarp_skelly": {
+		"sig": "4d0b79e2edefc5cb",
+		"status": "verified"
+	},
+	"back/magikarp_stripe": {
+		"sig": "a0a9079072992543",
+		"status": "verified"
+	},
+	"back/magikarp_tiger": {
+		"sig": "ce9c290c5296ee22",
+		"status": "verified"
+	},
+	"back/magikarp_twotone": {
+		"sig": "fc960f57fe309a38",
+		"status": "verified"
+	},
+	"back/magikarp_zebra": {
+		"sig": "b6e9f53b04d5ebea",
+		"status": "verified"
+	},
+	"back/magmar": {
+		"sig": "7634f4f9fdcca0f8",
+		"status": "verified"
+	},
+	"back/magmortar": {
+		"sig": "ea2ce8d76dd42c4a",
+		"status": "verified"
+	},
+	"back/magnemite": {
+		"sig": "c3d94c9e92bc50da",
+		"status": "verified"
+	},
+	"back/magneton": {
+		"sig": "0aae17faf18ae57d",
+		"status": "verified"
+	},
+	"back/magnezone": {
+		"sig": "5e998b2c65742682",
+		"status": "verified"
+	},
+	"back/mamoswine": {
+		"sig": "4b5c219e6b9fb724",
+		"status": "verified"
+	},
+	"back/mankey": {
+		"sig": "6937b6dbe2e7a309",
+		"status": "verified"
+	},
+	"back/mantine": {
+		"sig": "552e1fdee569160b",
+		"status": "verified"
+	},
+	"back/mantyke": {
+		"sig": "6dfa32aff74b1118",
+		"status": "verified"
+	},
+	"back/mareep": {
+		"sig": "161f2dbfeb3ce3cd",
+		"status": "verified"
+	},
+	"back/marill": {
+		"sig": "fe421368403f2be3",
+		"status": "verified"
+	},
+	"back/marowak_alolan": {
+		"sig": "dccf448d5669c8c8",
+		"status": "verified"
+	},
+	"back/marowak_plain": {
+		"sig": "5e3a965e6da00694",
+		"status": "verified"
+	},
+	"back/meganium": {
+		"sig": "ef82c2b0d07a9e79",
+		"status": "verified"
+	},
+	"back/meowth_alolan": {
+		"sig": "19bdad38e1770112",
+		"status": "verified"
+	},
+	"back/meowth_galarian": {
+		"sig": "bf680f0853ff6a65",
+		"status": "verified"
+	},
+	"back/meowth_plain": {
+		"sig": "fd28b2602dcbef1e",
+		"status": "verified"
+	},
+	"back/metapod": {
+		"sig": "e7baa5a33518b87d",
+		"status": "verified"
+	},
+	"back/mew": {
+		"sig": "db08761d13f65fd4",
+		"status": "verified"
+	},
+	"back/mewtwo_armored": {
+		"sig": "8eaf24350351f74b",
+		"status": "verified"
+	},
+	"back/mewtwo_plain": {
+		"sig": "5b60cceae64a259a",
+		"status": "verified"
+	},
+	"back/miltank": {
+		"sig": "31900d62c42b2a3f",
+		"status": "verified"
+	},
+	"back/mime_jr_": {
+		"sig": "bed8cf64eec64d48",
+		"status": "verified"
+	},
+	"back/misdreavus": {
+		"sig": "89060c614b801178",
+		"status": "verified"
+	},
+	"back/mismagius": {
+		"sig": "b7e697110321cf8c",
+		"status": "verified"
+	},
+	"back/moltres_galarian": {
+		"sig": "1b56d6e224e839a9",
+		"status": "verified"
+	},
+	"back/moltres_plain": {
+		"sig": "b4bb2bbccea308cd",
+		"status": "verified"
+	},
+	"back/mr__mime_galarian": {
+		"sig": "0f4afb8b92fd95f8",
+		"status": "stale"
+	},
+	"back/mr__mime_plain": {
+		"sig": "92d353c3258e44a9",
+		"status": "verified"
+	},
+	"back/mr__rime": {
+		"sig": "7d75aa9a0869bc89",
+		"status": "verified"
+	},
+	"back/muk_alolan": {
+		"sig": "55251a7438f338ed",
+		"status": "verified"
+	},
+	"back/muk_plain": {
+		"sig": "eac936a42ebac3cd",
+		"status": "verified"
+	},
+	"back/munchlax": {
+		"sig": "2bf4160cdf629752",
+		"status": "verified"
+	},
+	"back/murkrow": {
+		"sig": "99d41a69ab7aeccd",
+		"status": "verified"
+	},
+	"back/natu": {
+		"sig": "680bbb9194c52bdd",
+		"status": "verified"
+	},
+	"back/nidoking": {
+		"sig": "f6bb37ada4587997",
+		"status": "verified"
+	},
+	"back/nidoqueen": {
+		"sig": "1b39fab6ef243501",
+		"status": "verified"
+	},
+	"back/nidoran_f": {
+		"sig": "ba3712c5a3dd759c",
+		"status": "verified"
+	},
+	"back/nidoran_m": {
+		"sig": "4dd00f3f19ae58c4",
+		"status": "verified"
+	},
+	"back/nidorina": {
+		"sig": "6babf388de36de1a",
+		"status": "verified"
+	},
+	"back/nidorino": {
+		"sig": "fe56fb39bb07f4af",
+		"status": "verified"
+	},
+	"back/ninetales_alolan": {
+		"sig": "a00ea5f65893ba15",
+		"status": "verified"
+	},
+	"back/ninetales_plain": {
+		"sig": "1542e27aa5bd3df1",
+		"status": "verified"
+	},
+	"back/noctowl": {
+		"sig": "fb5606ba5d59458d",
+		"status": "verified"
+	},
+	"back/octillery": {
+		"sig": "afb4b188b8e1e0ed",
+		"status": "verified"
+	},
+	"back/oddish": {
+		"sig": "49296702d78ec522",
+		"status": "verified"
+	},
+	"back/omanyte": {
+		"sig": "938a697e374ce319",
+		"status": "verified"
+	},
+	"back/omastar": {
+		"sig": "c49ea338d3bc5557",
+		"status": "verified"
+	},
+	"back/onix": {
+		"sig": "14da03fd155f11c2",
+		"status": "verified"
+	},
+	"back/overqwil": {
+		"sig": "fc1ae9dd59ef5cb5",
+		"status": "verified"
+	},
+	"back/paras": {
+		"sig": "0e4795b324cbf76e",
+		"status": "verified"
+	},
+	"back/parasect": {
+		"sig": "79691930f12128c6",
+		"status": "verified"
+	},
+	"back/perrserker": {
+		"sig": "d09fee8b4df2a3d0",
+		"status": "verified"
+	},
+	"back/persian_alolan": {
+		"sig": "15141b78f804031b",
+		"status": "verified"
+	},
+	"back/persian_plain": {
+		"sig": "15141b78f804031b",
+		"status": "verified"
+	},
+	"back/phanpy": {
+		"sig": "6979d97a2a254a35",
+		"status": "verified"
+	},
+	"back/pichu_plain": {
+		"sig": "7c2040c793f90473",
+		"status": "verified"
+	},
+	"back/pichu_spiky": {
+		"sig": "3d5632aa1e2f1bb3",
+		"status": "verified"
+	},
+	"back/pidgeot": {
+		"sig": "c33fc86dd247c536",
+		"status": "verified"
+	},
+	"back/pidgeotto": {
+		"sig": "b46a0b30f2b79296",
+		"status": "stale"
+	},
+	"back/pidgey": {
+		"sig": "d2319fb63cc6d8e4",
+		"status": "verified"
+	},
+	"back/pikachu_chuchu": {
+		"sig": "e81f248835ccf4cf",
+		"status": "verified"
+	},
+	"back/pikachu_fly": {
+		"sig": "871ec4bb2c318886",
+		"status": "verified"
+	},
+	"back/pikachu_plain": {
+		"sig": "2683de63941fedb6",
+		"status": "verified"
+	},
+	"back/piloswine": {
+		"sig": "7347282f11711dc9",
+		"status": "verified"
+	},
+	"back/pineco": {
+		"sig": "4dd7d1f5778a51cb",
+		"status": "verified"
+	},
+	"back/pinsir": {
+		"sig": "8ce508bd34eed740",
+		"status": "verified"
+	},
+	"back/politoed": {
+		"sig": "f96c9f72e5a96efe",
+		"status": "verified"
+	},
+	"back/poliwag": {
+		"sig": "cf64d2a72b67c872",
+		"status": "verified"
+	},
+	"back/poliwhirl": {
+		"sig": "116517253304a4ab",
+		"status": "verified"
+	},
+	"back/poliwrath": {
+		"sig": "c9e39d3f2767e965",
+		"status": "verified"
+	},
+	"back/ponyta_galarian": {
+		"sig": "d7ad46f6a7e6ebd5",
+		"status": "verified"
+	},
+	"back/ponyta_plain": {
+		"sig": "89a6ba9d1b056d65",
+		"status": "verified"
+	},
+	"back/porygon": {
+		"sig": "7a0cd2c2a013559d",
+		"status": "verified"
+	},
+	"back/porygon2": {
+		"sig": "b4ad7db5874d18b2",
+		"status": "verified"
+	},
+	"back/porygon_z": {
+		"sig": "048a9809fd83e757",
+		"status": "verified"
+	},
+	"back/primeape": {
+		"sig": "ce83114d9b759592",
+		"status": "verified"
+	},
+	"back/psyduck": {
+		"sig": "30dcb78eac0b939b",
+		"status": "verified"
+	},
+	"back/pupitar": {
+		"sig": "8460426df617f4c0",
+		"status": "verified"
+	},
+	"back/quagsire": {
+		"sig": "433ac813d67c4b65",
+		"status": "verified"
+	},
+	"back/quilava": {
+		"sig": "1f52e6b1f8044ae4",
+		"status": "verified"
+	},
+	"back/qwilfish_hisuian": {
+		"sig": "ac0caf326fe456a9",
+		"status": "verified"
+	},
+	"back/qwilfish_plain": {
+		"sig": "d6c16e9c5fdb8595",
+		"status": "verified"
+	},
+	"back/raichu_alolan": {
+		"sig": "58dc6315894a253a",
+		"status": "verified"
+	},
+	"back/raichu_plain": {
+		"sig": "c8f3c44da72b39c8",
+		"status": "verified"
+	},
+	"back/raikou": {
+		"sig": "48b42d28def97034",
+		"status": "verified"
+	},
+	"back/rapidash_galarian": {
+		"sig": "27df2d5d782d6614",
+		"status": "verified"
+	},
+	"back/rapidash_plain": {
+		"sig": "3afd98fda9de69ce",
+		"status": "verified"
+	},
+	"back/raticate_alolan": {
+		"sig": "54f4bf8aeee9f325",
+		"status": "verified"
+	},
+	"back/raticate_plain": {
+		"sig": "c80967c8e4fa8a30",
+		"status": "verified"
+	},
+	"back/rattata_alolan": {
+		"sig": "9aff975617712720",
+		"status": "verified"
+	},
+	"back/rattata_plain": {
+		"sig": "8cd34f536a02ba73",
+		"status": "verified"
+	},
+	"back/remoraid": {
+		"sig": "5349fab37706ae2e",
+		"status": "verified"
+	},
+	"back/rhydon": {
+		"sig": "921f05fedde7126a",
+		"status": "verified"
+	},
+	"back/rhyhorn": {
+		"sig": "2b6efed795e5bb14",
+		"status": "verified"
+	},
+	"back/rhyperior": {
+		"sig": "274be8102f8a73be",
+		"status": "verified"
+	},
+	"back/sandshrew_alolan": {
+		"sig": "e0d2803d23384e20",
+		"status": "verified"
+	},
+	"back/sandshrew_plain": {
+		"sig": "2f3363195a119e72",
+		"status": "verified"
+	},
+	"back/sandslash_alolan": {
+		"sig": "6e73540e72ae25cc",
+		"status": "verified"
+	},
+	"back/sandslash_plain": {
+		"sig": "45342cd3db2fd491",
+		"status": "verified"
+	},
+	"back/scizor": {
+		"sig": "3c13a454e52f4de8",
+		"status": "verified"
+	},
+	"back/scyther": {
+		"sig": "9646ae2d379bef92",
+		"status": "verified"
+	},
+	"back/seadra": {
+		"sig": "fac7363ddc3d86d0",
+		"status": "verified"
+	},
+	"back/seaking": {
+		"sig": "26b1b81ce2e7591c",
+		"status": "verified"
+	},
+	"back/seel": {
+		"sig": "54653496754fd962",
+		"status": "verified"
+	},
+	"back/sentret": {
+		"sig": "ac206481aea10a73",
+		"status": "verified"
+	},
+	"back/shellder": {
+		"sig": "f74e481c42a3b82d",
+		"status": "verified"
+	},
+	"back/shuckle": {
+		"sig": "a190c67df3d19ce5",
+		"status": "verified"
+	},
+	"back/sirfetch_d": {
+		"sig": "46a4d86d3e391b87",
+		"status": "verified"
+	},
+	"back/skarmory": {
+		"sig": "2727835bb0177da7",
+		"status": "verified"
+	},
+	"back/skiploom": {
+		"sig": "bb4b224deb6e9da8",
+		"status": "verified"
+	},
+	"back/slowbro_galarian": {
+		"sig": "7fe55df905d2bb20",
+		"status": "stale"
+	},
+	"back/slowbro_plain": {
+		"sig": "88d7970a95b680d4",
+		"status": "verified"
+	},
+	"back/slowking_galarian": {
+		"sig": "5934989b5ddc795c",
+		"status": "verified"
+	},
+	"back/slowking_plain": {
+		"sig": "22c2447e202e9d7e",
+		"status": "verified"
+	},
+	"back/slowpoke_galarian": {
+		"sig": "f091d1a96d7a1daf",
+		"status": "verified"
+	},
+	"back/slowpoke_plain": {
+		"sig": "402c83c06c7cd121",
+		"status": "verified"
+	},
+	"back/slugma": {
+		"sig": "c5b286f0379f474d",
+		"status": "verified"
+	},
+	"back/smeargle": {
+		"sig": "8be093a3d8ec6222",
+		"status": "verified"
+	},
+	"back/smoochum": {
+		"sig": "ed75479d173da7cc",
+		"status": "verified"
+	},
+	"back/sneasel_hisuian": {
+		"sig": "ea67c8f4c12f2c0c",
+		"status": "verified"
+	},
+	"back/sneasel_plain": {
+		"sig": "f6929230ba54732d",
+		"status": "verified"
+	},
+	"back/sneasler": {
+		"sig": "04867087aacdb294",
+		"status": "verified"
+	},
+	"back/snorlax": {
+		"sig": "3fd45ab52689f4a2",
+		"status": "verified"
+	},
+	"back/snubbull": {
+		"sig": "82d2d87fd16e1cea",
+		"status": "verified"
+	},
+	"back/spearow": {
+		"sig": "f6f564ddfae4b218",
+		"status": "verified"
+	},
+	"back/spinarak": {
+		"sig": "c7219e69c1a92626",
+		"status": "verified"
+	},
+	"back/squirtle": {
+		"sig": "0e53a4c722a791f1",
+		"status": "verified"
+	},
+	"back/stantler": {
+		"sig": "39cc5557bbfcac24",
+		"status": "verified"
+	},
+	"back/starmie": {
+		"sig": "27b08fedb72321a6",
+		"status": "stale"
+	},
+	"back/staryu": {
+		"sig": "c08f45f874d7c2f8",
+		"status": "verified"
+	},
+	"back/steelix": {
+		"sig": "b1507e32220ac032",
+		"status": "verified"
+	},
+	"back/sudowoodo": {
+		"sig": "c14feee596e385d0",
+		"status": "verified"
+	},
+	"back/suicune": {
+		"sig": "9e19dfdfcf9f15df",
+		"status": "verified"
+	},
+	"back/sunflora": {
+		"sig": "32689f0638401e6f",
+		"status": "verified"
+	},
+	"back/sunkern": {
+		"sig": "3e676a7371ef3776",
+		"status": "verified"
+	},
+	"back/swinub": {
+		"sig": "3a91e1411ec0fa1f",
+		"status": "verified"
+	},
+	"back/sylveon": {
+		"sig": "45dc1c44a4f7bea6",
+		"status": "verified"
+	},
+	"back/tangela": {
+		"sig": "1904b2c998bd805d",
+		"status": "stale"
+	},
+	"back/tangrowth": {
+		"sig": "a77d5a702e48bdbe",
+		"status": "verified"
+	},
+	"back/tauros_paldean": {
+		"sig": "e9ce30ee144a6393",
+		"status": "verified"
+	},
+	"back/tauros_paldean_fire": {
+		"sig": "ac612a5ae93c3c9f",
+		"status": "verified"
+	},
+	"back/tauros_paldean_water": {
+		"sig": "ce84cc7031c0cc8f",
+		"status": "verified"
+	},
+	"back/tauros_plain": {
+		"sig": "16cda9cc7c52d1b9",
+		"status": "verified"
+	},
+	"back/teddiursa": {
+		"sig": "c3c0b92d9aac3fcd",
+		"status": "verified"
+	},
+	"back/tentacool": {
+		"sig": "94fda632629deafa",
+		"status": "verified"
+	},
+	"back/tentacruel": {
+		"sig": "4e72d2bc05c7a2c9",
+		"status": "verified"
+	},
+	"back/togekiss": {
+		"sig": "0e0d514f3401479f",
+		"status": "verified"
+	},
+	"back/togepi": {
+		"sig": "bf5993c4c0118e48",
+		"status": "verified"
+	},
+	"back/togetic": {
+		"sig": "46ba8dc1ee560562",
+		"status": "verified"
+	},
+	"back/totodile": {
+		"sig": "bbe66fe1b34a943a",
+		"status": "verified"
+	},
+	"back/typhlosion_hisuian": {
+		"sig": "bf24630473991240",
+		"status": "verified"
+	},
+	"back/typhlosion_plain": {
+		"sig": "ffc0751e10e6b381",
+		"status": "verified"
+	},
+	"back/tyranitar": {
+		"sig": "cfe1f90dc68439bc",
+		"status": "verified"
+	},
+	"back/tyrogue": {
+		"sig": "00155b86b6121119",
+		"status": "verified"
+	},
+	"back/umbreon": {
+		"sig": "97a6676e102a5cad",
+		"status": "verified"
+	},
+	"back/unown_a": {
+		"sig": "60f44621a5aeaef6",
+		"status": "verified"
+	},
+	"back/unown_b": {
+		"sig": "c2a485e22a576f5d",
+		"status": "verified"
+	},
+	"back/unown_c": {
+		"sig": "f9a8a852933d0f98",
+		"status": "verified"
+	},
+	"back/unown_d": {
+		"sig": "bd8b81c74cc8d124",
+		"status": "verified"
+	},
+	"back/unown_e": {
+		"sig": "093d66704510ec62",
+		"status": "verified"
+	},
+	"back/unown_exclamation": {
+		"sig": "45c9f82a2874fe6f",
+		"status": "verified"
+	},
+	"back/unown_f": {
+		"sig": "0ef77bd64c059c6b",
+		"status": "verified"
+	},
+	"back/unown_g": {
+		"sig": "d6ff3770e2e92f3c",
+		"status": "verified"
+	},
+	"back/unown_h": {
+		"sig": "3dbfed6033def187",
+		"status": "verified"
+	},
+	"back/unown_i": {
+		"sig": "72b819e99ddeaea9",
+		"status": "verified"
+	},
+	"back/unown_j": {
+		"sig": "eb8a50463f4b387f",
+		"status": "verified"
+	},
+	"back/unown_k": {
+		"sig": "59fa33a3182c2c17",
+		"status": "verified"
+	},
+	"back/unown_l": {
+		"sig": "0a1c77b1cace13de",
+		"status": "verified"
+	},
+	"back/unown_m": {
+		"sig": "86e26b302d336a39",
+		"status": "verified"
+	},
+	"back/unown_n": {
+		"sig": "bdf35d776a7f05c6",
+		"status": "verified"
+	},
+	"back/unown_o": {
+		"sig": "23ae828bdaa4c35b",
+		"status": "verified"
+	},
+	"back/unown_p": {
+		"sig": "5bb25d50c4069021",
+		"status": "verified"
+	},
+	"back/unown_q": {
+		"sig": "a7e83a7674bc6d03",
+		"status": "verified"
+	},
+	"back/unown_question": {
+		"sig": "266a7d797212f752",
+		"status": "verified"
+	},
+	"back/unown_r": {
+		"sig": "80a4d00d57ff9617",
+		"status": "verified"
+	},
+	"back/unown_s": {
+		"sig": "999778c31f9cd1c6",
+		"status": "verified"
+	},
+	"back/unown_t": {
+		"sig": "1d34fd19553bb4b5",
+		"status": "verified"
+	},
+	"back/unown_u": {
+		"sig": "8be6d74c8538c2db",
+		"status": "verified"
+	},
+	"back/unown_v": {
+		"sig": "d607e5a342987416",
+		"status": "verified"
+	},
+	"back/unown_w": {
+		"sig": "2018f480ca8a04cd",
+		"status": "verified"
+	},
+	"back/unown_x": {
+		"sig": "4ef97ba3db16be0c",
+		"status": "verified"
+	},
+	"back/unown_y": {
+		"sig": "3203dcb1fce7a793",
+		"status": "verified"
+	},
+	"back/unown_z": {
+		"sig": "6818ed070c36d9c2",
+		"status": "verified"
+	},
+	"back/ursaluna_bloodmoon": {
+		"sig": "fd153a10f2031e56",
+		"status": "verified"
+	},
+	"back/ursaluna_plain": {
+		"sig": "3ac740bf22e95199",
+		"status": "verified"
+	},
+	"back/ursaring": {
+		"sig": "431ed7a5f1483fc7",
+		"status": "verified"
+	},
+	"back/vaporeon": {
+		"sig": "209ff42f51ad3fe3",
+		"status": "stale"
+	},
+	"back/venomoth": {
+		"sig": "0a95eaef484540a7",
+		"status": "stale"
+	},
+	"back/venonat": {
+		"sig": "11bc29f7d3953774",
+		"status": "verified"
+	},
+	"back/venusaur": {
+		"sig": "d1ecadab037989ec",
+		"status": "verified"
+	},
+	"back/victreebel": {
+		"sig": "e70e9b781c0851cd",
+		"status": "verified"
+	},
+	"back/vileplume": {
+		"sig": "a03196f0f143c6eb",
+		"status": "verified"
+	},
+	"back/voltorb_hisuian": {
+		"sig": "5b7d34effe0743c4",
+		"status": "verified"
+	},
+	"back/voltorb_plain": {
+		"sig": "2f5d3ee576d4367c",
+		"status": "verified"
+	},
+	"back/vulpix_alolan": {
+		"sig": "d8743d0b63520fbb",
+		"status": "verified"
+	},
+	"back/vulpix_plain": {
+		"sig": "af849ac69c6b27e5",
+		"status": "verified"
+	},
+	"back/wartortle": {
+		"sig": "c8a751367c0fc6fc",
+		"status": "verified"
+	},
+	"back/weavile": {
+		"sig": "4e9b86e35e8a7e14",
+		"status": "verified"
+	},
+	"back/weedle": {
+		"sig": "cfe842c8bc742505",
+		"status": "verified"
+	},
+	"back/weepinbell": {
+		"sig": "e4411eb0af830698",
+		"status": "verified"
+	},
+	"back/weezing_galarian": {
+		"sig": "f4296738a90a2ce8",
+		"status": "verified"
+	},
+	"back/weezing_plain": {
+		"sig": "ab3aa594be415310",
+		"status": "verified"
+	},
+	"back/wigglytuff": {
+		"sig": "2c35ed52a0885f9e",
+		"status": "verified"
+	},
+	"back/wobbuffet": {
+		"sig": "b370bea3e42729de",
+		"status": "verified"
+	},
+	"back/wooper_paldean": {
+		"sig": "034346ecb31d1b10",
+		"status": "verified"
+	},
+	"back/wooper_plain": {
+		"sig": "7c14afc9ea355616",
+		"status": "verified"
+	},
+	"back/wynaut": {
+		"sig": "2e807d1ff1f1b90b",
+		"status": "verified"
+	},
+	"back/wyrdeer": {
+		"sig": "dd92139c2b479c71",
+		"status": "verified"
+	},
+	"back/xatu": {
+		"sig": "46e6b5076957ec46",
+		"status": "verified"
+	},
+	"back/yanma": {
+		"sig": "05302f03802057ab",
+		"status": "verified"
+	},
+	"back/yanmega": {
+		"sig": "4c2d8b1cb4845de6",
+		"status": "verified"
+	},
+	"back/zapdos_galarian": {
+		"sig": "d265e6e3f3e35d60",
+		"status": "verified"
+	},
+	"back/zapdos_plain": {
+		"sig": "a8f71d56675a35cd",
+		"status": "verified"
+	},
+	"back/zubat": {
+		"sig": "30b8f4156fd8619c",
+		"status": "verified"
+	},
+	"front/abra": {
+		"sig": "fe87859a7f748f87",
+		"status": "verified"
+	},
+	"front/aerodactyl": {
+		"sig": "12c64938c3039345",
+		"status": "stale"
+	},
+	"front/aipom": {
+		"sig": "e695c469f06b6436",
+		"status": "verified"
+	},
+	"front/alakazam": {
+		"sig": "9e99f7fc1627cf04",
+		"status": "verified"
+	},
+	"front/ambipom": {
+		"sig": "a9eb8822a07b3974",
+		"status": "verified"
+	},
+	"front/ampharos": {
+		"sig": "f747c702b5dcbe92",
+		"status": "verified"
+	},
+	"front/annihilape": {
+		"sig": "140ecfea307ac43c",
+		"status": "verified"
+	},
+	"front/arbok_agatha": {
+		"sig": "d4b4f362d5cbdf7f",
+		"status": "verified"
+	},
+	"front/arbok_ariana": {
+		"sig": "4e7a635b069daa42",
+		"status": "verified"
+	},
+	"front/arbok_johto": {
+		"sig": "51afc6d0e19ac9f1",
+		"status": "verified"
+	},
+	"front/arbok_kanto": {
+		"sig": "56d549923fa388cb",
+		"status": "verified"
+	},
+	"front/arbok_koga": {
+		"sig": "83dde95e9d5da9f9",
+		"status": "verified"
+	},
+	"front/arcanine_hisuian": {
+		"sig": "2582c6876289978b",
+		"status": "verified"
+	},
+	"front/arcanine_plain": {
+		"sig": "7f2865680d6bc436",
+		"status": "verified"
+	},
+	"front/ariados": {
+		"sig": "c7967f18d9dafc46",
+		"status": "verified"
+	},
+	"front/articuno_galarian": {
+		"sig": "5a16256b766bfe39",
+		"status": "verified"
+	},
+	"front/articuno_plain": {
+		"sig": "84bb90d50e669296",
+		"status": "verified"
+	},
+	"front/azumarill": {
+		"sig": "1c8cb392c455f526",
+		"status": "verified"
+	},
+	"front/azurill": {
+		"sig": "a6a96f9e883f3b51",
+		"status": "verified"
+	},
+	"front/bayleef": {
+		"sig": "d9851e3fcd5e2fa8",
+		"status": "stale"
+	},
+	"front/beedrill": {
+		"sig": "22bb925d66aca18e",
+		"status": "verified"
+	},
+	"front/bellossom": {
+		"sig": "fa7184b4aa43461c",
+		"status": "verified"
+	},
+	"front/bellsprout": {
+		"sig": "1cf91578fc046565",
+		"status": "verified"
+	},
+	"front/blastoise": {
+		"sig": "849179fa6e778ff9",
+		"status": "verified"
+	},
+	"front/blissey": {
+		"sig": "c7dba9ac98ccc614",
+		"status": "verified"
+	},
+	"front/bonsly": {
+		"sig": "166890bb9ed78511",
+		"status": "verified"
+	},
+	"front/bulbasaur": {
+		"sig": "7142cc01a952aa87",
+		"status": "verified"
+	},
+	"front/butterfree": {
+		"sig": "b40276493514e0a7",
+		"status": "verified"
+	},
+	"front/caterpie": {
+		"sig": "f33884ce2c1459ae",
+		"status": "verified"
+	},
+	"front/celebi": {
+		"sig": "70d2d8cafc198540",
+		"status": "verified"
+	},
+	"front/chansey": {
+		"sig": "d9f6da4ecd967d4b",
+		"status": "verified"
+	},
+	"front/charizard": {
+		"sig": "bc883599cae6a5af",
+		"status": "verified"
+	},
+	"front/charmander": {
+		"sig": "de9ed08ff03792a4",
+		"status": "verified"
+	},
+	"front/charmeleon": {
+		"sig": "000ce368e870718c",
+		"status": "stale"
+	},
+	"front/chikorita": {
+		"sig": "a37849fa41197f09",
+		"status": "verified"
+	},
+	"front/chinchou": {
+		"sig": "d63cd44c62fe9a37",
+		"status": "verified"
+	},
+	"front/clefable": {
+		"sig": "cbd5f3cce4874a62",
+		"status": "verified"
+	},
+	"front/clefairy": {
+		"sig": "82a261df193d48f4",
+		"status": "verified"
+	},
+	"front/cleffa": {
+		"sig": "d342216f5d3a5738",
+		"status": "verified"
+	},
+	"front/clodsire": {
+		"sig": "96fa560c897dbe99",
+		"status": "verified"
+	},
+	"front/cloyster": {
+		"sig": "42561989a7253d07",
+		"status": "verified"
+	},
+	"front/corsola_galarian": {
+		"sig": "bf0097a71832cbdd",
+		"status": "verified"
+	},
+	"front/corsola_plain": {
+		"sig": "f8623c4805a4dd8d",
+		"status": "verified"
+	},
+	"front/crobat": {
+		"sig": "09f9c5b3fd51982c",
+		"status": "stale"
+	},
+	"front/croconaw": {
+		"sig": "25cd3970bb62485b",
+		"status": "verified"
+	},
+	"front/cubone": {
+		"sig": "afa312f896375b53",
+		"status": "verified"
+	},
+	"front/cursola": {
+		"sig": "bedb42f6933a93b3",
+		"status": "verified"
+	},
+	"front/cyndaquil": {
+		"sig": "f28bbfd7795246de",
+		"status": "verified"
+	},
+	"front/delibird": {
+		"sig": "cf8a52693534d88f",
+		"status": "verified"
+	},
+	"front/dewgong": {
+		"sig": "a21383b290fc17c6",
+		"status": "verified"
+	},
+	"front/diglett_alolan": {
+		"sig": "44f44378dd5bd4ee",
+		"status": "verified"
+	},
+	"front/diglett_plain": {
+		"sig": "0217c306c06ceaff",
+		"status": "verified"
+	},
+	"front/ditto": {
+		"sig": "ea422fb11d832f81",
+		"status": "verified"
+	},
+	"front/dodrio": {
+		"sig": "9e5c23479ca36d38",
+		"status": "verified"
+	},
+	"front/doduo": {
+		"sig": "fa3f067941cc92f2",
+		"status": "verified"
+	},
+	"front/donphan": {
+		"sig": "c9e6c83cf5cde75e",
+		"status": "verified"
+	},
+	"front/dragonair": {
+		"sig": "077efe3edc8906ba",
+		"status": "stale"
+	},
+	"front/dragonite": {
+		"sig": "bf8f7d5ef1c83e63",
+		"status": "verified"
+	},
+	"front/dratini": {
+		"sig": "31df25a4666f8163",
+		"status": "stale"
+	},
+	"front/drowzee": {
+		"sig": "fd1960a77ca5d5a2",
+		"status": "verified"
+	},
+	"front/dudunsparce_three_segment": {
+		"sig": "271f4513ec703f0e",
+		"status": "stale"
+	},
+	"front/dudunsparce_two_segment": {
+		"sig": "b3b81f395cac66d0",
+		"status": "stale"
+	},
+	"front/dugtrio_alolan": {
+		"sig": "f6d2ff7a270c485c",
+		"status": "verified"
+	},
+	"front/dugtrio_plain": {
+		"sig": "3fee48b8bc19a7d9",
+		"status": "verified"
+	},
+	"front/dunsparce": {
+		"sig": "8b356c48cf191ca4",
+		"status": "verified"
+	},
+	"front/eevee": {
+		"sig": "85fdeebc7c72c19f",
+		"status": "verified"
+	},
+	"front/ekans": {
+		"sig": "f2256eea05338133",
+		"status": "stale"
+	},
+	"front/electabuzz": {
+		"sig": "6cc54f3395c15552",
+		"status": "verified"
+	},
+	"front/electivire": {
+		"sig": "b64bf588faffd728",
+		"status": "verified"
+	},
+	"front/electrode_hisuian": {
+		"sig": "664a841fd5b5b912",
+		"status": "verified"
+	},
+	"front/electrode_plain": {
+		"sig": "9564b952e4db692b",
+		"status": "verified"
+	},
+	"front/elekid": {
+		"sig": "c6e997992444fd0a",
+		"status": "verified"
+	},
+	"front/entei": {
+		"sig": "5a49ae28f9070e87",
+		"status": "verified"
+	},
+	"front/espeon": {
+		"sig": "4ad9fdf832d38f2c",
+		"status": "verified"
+	},
+	"front/exeggcute": {
+		"sig": "23d6d8054c1c8ffb",
+		"status": "verified"
+	},
+	"front/exeggutor_alolan": {
+		"sig": "3c1e40d44ea8c14e",
+		"status": "verified"
+	},
+	"front/exeggutor_plain": {
+		"sig": "0dc2a8f9d2a173a7",
+		"status": "verified"
+	},
+	"front/farfetch_d_galarian": {
+		"sig": "7330a2a5f1f745e7",
+		"status": "verified"
+	},
+	"front/farfetch_d_plain": {
+		"sig": "3615e17230254d5b",
+		"status": "verified"
+	},
+	"front/farigiraf": {
+		"sig": "4b010d2457aef774",
+		"status": "verified"
+	},
+	"front/fearow": {
+		"sig": "fbfcac4ecd398095",
+		"status": "verified"
+	},
+	"front/feraligatr": {
+		"sig": "3f43f67865ea3a57",
+		"status": "verified"
+	},
+	"front/flaaffy": {
+		"sig": "6918b54d08c4d0fb",
+		"status": "verified"
+	},
+	"front/flareon": {
+		"sig": "25e6db04f20049f6",
+		"status": "verified"
+	},
+	"front/forretress": {
+		"sig": "2a9a5f594a4c923f",
+		"status": "verified"
+	},
+	"front/furret": {
+		"sig": "e4cb9ae32c1ef572",
+		"status": "verified"
+	},
+	"front/gastly": {
+		"sig": "7e2df9a650eab374",
+		"status": "verified"
+	},
+	"front/gengar": {
+		"sig": "121207d9382fa317",
+		"status": "stale"
+	},
+	"front/geodude_alolan": {
+		"sig": "dd37f46196cfa782",
+		"status": "verified"
+	},
+	"front/geodude_plain": {
+		"sig": "96f383d149f4806c",
+		"status": "verified"
+	},
+	"front/girafarig": {
+		"sig": "e6338ad87ef60b6e",
+		"status": "verified"
+	},
+	"front/glaceon": {
+		"sig": "ffa9213a95c5f5f1",
+		"status": "verified"
+	},
+	"front/gligar": {
+		"sig": "6338641b7efad6e3",
+		"status": "stale"
+	},
+	"front/gliscor": {
+		"sig": "0c5191add775a384",
+		"status": "verified"
+	},
+	"front/gloom": {
+		"sig": "0e103555e9bc7640",
+		"status": "verified"
+	},
+	"front/golbat": {
+		"sig": "3000a7939a62553a",
+		"status": "verified"
+	},
+	"front/goldeen": {
+		"sig": "3c21b094cb81fdbe",
+		"status": "stale"
+	},
+	"front/golduck": {
+		"sig": "bbc57dc725f51a5d",
+		"status": "verified"
+	},
+	"front/golem_alolan": {
+		"sig": "faa8d4ccea4abeee",
+		"status": "verified"
+	},
+	"front/golem_plain": {
+		"sig": "fb29d7905165e37e",
+		"status": "verified"
+	},
+	"front/granbull": {
+		"sig": "a17c14f83d9f27aa",
+		"status": "stale"
+	},
+	"front/graveler_alolan": {
+		"sig": "e149253926e7a6b1",
+		"status": "verified"
+	},
+	"front/graveler_plain": {
+		"sig": "4e08e231e38a5dde",
+		"status": "verified"
+	},
+	"front/grimer_alolan": {
+		"sig": "2f623da1c31e84bc",
+		"status": "verified"
+	},
+	"front/grimer_plain": {
+		"sig": "44eaa605ab612025",
+		"status": "verified"
+	},
+	"front/growlithe_hisuian": {
+		"sig": "1ad6e612f934240c",
+		"status": "verified"
+	},
+	"front/growlithe_plain": {
+		"sig": "d4e555a2a949b5da",
+		"status": "verified"
+	},
+	"front/gyarados_plain": {
+		"sig": "1a2d54c4abc5b892",
+		"status": "stale"
+	},
+	"front/gyarados_red": {
+		"sig": "51035bc064d56d24",
+		"status": "verified"
+	},
+	"front/happiny": {
+		"sig": "33b3783574dcbaf3",
+		"status": "stale"
+	},
+	"front/haunter": {
+		"sig": "9c4820c75d676f9e",
+		"status": "verified"
+	},
+	"front/heracross": {
+		"sig": "eb8e06e9fbca0871",
+		"status": "verified"
+	},
+	"front/hitmonchan": {
+		"sig": "b0ad0cff1a133121",
+		"status": "verified"
+	},
+	"front/hitmonlee": {
+		"sig": "afed09e7da5d931d",
+		"status": "verified"
+	},
+	"front/hitmontop": {
+		"sig": "9fa1d40f1bfd4a47",
+		"status": "verified"
+	},
+	"front/ho_oh": {
+		"sig": "96b43c66ae29590d",
+		"status": "verified"
+	},
+	"front/honchkrow": {
+		"sig": "c8cc7f74184100eb",
+		"status": "verified"
+	},
+	"front/hoothoot": {
+		"sig": "78478086c003edf3",
+		"status": "stale"
+	},
+	"front/hoppip": {
+		"sig": "eca71d1b07a88cf9",
+		"status": "verified"
+	},
+	"front/horsea": {
+		"sig": "da49ceafa8b04908",
+		"status": "verified"
+	},
+	"front/houndoom": {
+		"sig": "0b75415bcbd7a60f",
+		"status": "verified"
+	},
+	"front/houndour": {
+		"sig": "d68524a63bf8fbd0",
+		"status": "verified"
+	},
+	"front/hypno": {
+		"sig": "3a3ddc3e485542e3",
+		"status": "verified"
+	},
+	"front/igglybuff": {
+		"sig": "33c566c28dd50b85",
+		"status": "verified"
+	},
+	"front/ivysaur": {
+		"sig": "5e926673530d6c91",
+		"status": "verified"
+	},
+	"front/jigglypuff": {
+		"sig": "fdccc439eb396f6a",
+		"status": "verified"
+	},
+	"front/jolteon": {
+		"sig": "64277dc1c5eee5d4",
+		"status": "verified"
+	},
+	"front/jumpluff": {
+		"sig": "2c6cce5d9cb5bcab",
+		"status": "verified"
+	},
+	"front/jynx": {
+		"sig": "82e8c266a3f90f6e",
+		"status": "verified"
+	},
+	"front/kabuto": {
+		"sig": "b7e81bbfc2493fbd",
+		"status": "verified"
+	},
+	"front/kabutops": {
+		"sig": "11072822298693f7",
+		"status": "verified"
+	},
+	"front/kadabra": {
+		"sig": "f91377946d2ea015",
+		"status": "verified"
+	},
+	"front/kakuna": {
+		"sig": "ff6b64dd12bf2c58",
+		"status": "verified"
+	},
+	"front/kangaskhan": {
+		"sig": "86eb2890706581ce",
+		"status": "verified"
+	},
+	"front/kingdra": {
+		"sig": "25452acfa10ea331",
+		"status": "stale"
+	},
+	"front/kingler": {
+		"sig": "8a5ed1e391455f79",
+		"status": "verified"
+	},
+	"front/kleavor": {
+		"sig": "57e1b5fb103beb1a",
+		"status": "stale"
+	},
+	"front/koffing": {
+		"sig": "10324e1061c76272",
+		"status": "verified"
+	},
+	"front/krabby": {
+		"sig": "ab928677250011aa",
+		"status": "verified"
+	},
+	"front/lanturn": {
+		"sig": "c8ab32af1344390f",
+		"status": "verified"
+	},
+	"front/lapras": {
+		"sig": "d9a7b90b52982705",
+		"status": "verified"
+	},
+	"front/larvitar": {
+		"sig": "12cb4f765c9b3a45",
+		"status": "verified"
+	},
+	"front/leafeon": {
+		"sig": "25d3424069667272",
+		"status": "verified"
+	},
+	"front/ledian": {
+		"sig": "55e2fb82d7062be6",
+		"status": "stale"
+	},
+	"front/ledyba": {
+		"sig": "2ea5aa6c7cd7c907",
+		"status": "verified"
+	},
+	"front/lickilicky": {
+		"sig": "1b8498637d51cff2",
+		"status": "stale"
+	},
+	"front/lickitung": {
+		"sig": "ec81bffe17e1ce43",
+		"status": "verified"
+	},
+	"front/lugia": {
+		"sig": "60c725af90ce4e44",
+		"status": "verified"
+	},
+	"front/machamp": {
+		"sig": "95eb99dc2f7bec8c",
+		"status": "verified"
+	},
+	"front/machoke": {
+		"sig": "937aa6eebe438041",
+		"status": "verified"
+	},
+	"front/machop": {
+		"sig": "7b0cdf9761977c57",
+		"status": "verified"
+	},
+	"front/magby": {
+		"sig": "7deedbbd35c13e16",
+		"status": "verified"
+	},
+	"front/magcargo": {
+		"sig": "705783eac5ac82b6",
+		"status": "verified"
+	},
+	"front/magikarp_bubbles": {
+		"sig": "255ae5dd7cd3b629",
+		"status": "verified"
+	},
+	"front/magikarp_calico1": {
+		"sig": "ed06fb6bd8daff48",
+		"status": "verified"
+	},
+	"front/magikarp_calico2": {
+		"sig": "5a5ce9015321904a",
+		"status": "verified"
+	},
+	"front/magikarp_calico3": {
+		"sig": "cb58a361cbb03385",
+		"status": "verified"
+	},
+	"front/magikarp_dapples": {
+		"sig": "530276f25bb5dbde",
+		"status": "verified"
+	},
+	"front/magikarp_diamonds": {
+		"sig": "3324f46524233bae",
+		"status": "stale"
+	},
+	"front/magikarp_forehead1": {
+		"sig": "7e7d8dbb2602137d",
+		"status": "verified"
+	},
+	"front/magikarp_forehead2": {
+		"sig": "7442734f226b7647",
+		"status": "verified"
+	},
+	"front/magikarp_mask1": {
+		"sig": "fbbd9d532200c3af",
+		"status": "verified"
+	},
+	"front/magikarp_mask2": {
+		"sig": "3895fd8abcfe2d0c",
+		"status": "verified"
+	},
+	"front/magikarp_orca": {
+		"sig": "aae63fd5da80d53f",
+		"status": "verified"
+	},
+	"front/magikarp_patches": {
+		"sig": "5533435535f39730",
+		"status": "verified"
+	},
+	"front/magikarp_plain": {
+		"sig": "dd996dcb5d03800b",
+		"status": "verified"
+	},
+	"front/magikarp_raindrop": {
+		"sig": "f8df4de26e03453c",
+		"status": "verified"
+	},
+	"front/magikarp_saucy": {
+		"sig": "c04caa65158ddcf8",
+		"status": "verified"
+	},
+	"front/magikarp_skelly": {
+		"sig": "0dc433d4e07a9702",
+		"status": "verified"
+	},
+	"front/magikarp_stripe": {
+		"sig": "767472f892de54ae",
+		"status": "verified"
+	},
+	"front/magikarp_tiger": {
+		"sig": "92ce358b19b0cce6",
+		"status": "verified"
+	},
+	"front/magikarp_twotone": {
+		"sig": "32c17c919aab0f7e",
+		"status": "verified"
+	},
+	"front/magikarp_zebra": {
+		"sig": "b129a4a97bf1500c",
+		"status": "verified"
+	},
+	"front/magmar": {
+		"sig": "133041363d954bbd",
+		"status": "verified"
+	},
+	"front/magmortar": {
+		"sig": "721fdf528ff1f4cb",
+		"status": "verified"
+	},
+	"front/magnemite": {
+		"sig": "4156d3b2915e2b85",
+		"status": "verified"
+	},
+	"front/magneton": {
+		"sig": "3017c31d443b5569",
+		"status": "verified"
+	},
+	"front/magnezone": {
+		"sig": "cc82c09e38cf4cdd",
+		"status": "verified"
+	},
+	"front/mamoswine": {
+		"sig": "6e1576471e35fe4f",
+		"status": "stale"
+	},
+	"front/mankey": {
+		"sig": "5cd0ee6339577a43",
+		"status": "verified"
+	},
+	"front/mantine": {
+		"sig": "711e8213c4f0ae17",
+		"status": "verified"
+	},
+	"front/mantyke": {
+		"sig": "ff78f362f6686fd2",
+		"status": "verified"
+	},
+	"front/mareep": {
+		"sig": "bfb78de3772dac0b",
+		"status": "verified"
+	},
+	"front/marill": {
+		"sig": "fc1adaa5516a829e",
+		"status": "verified"
+	},
+	"front/marowak_alolan": {
+		"sig": "861290e3ab8b2f19",
+		"status": "verified"
+	},
+	"front/marowak_plain": {
+		"sig": "dd3dd7153c644d20",
+		"status": "verified"
+	},
+	"front/meganium": {
+		"sig": "5e5438e44361aac1",
+		"status": "verified"
+	},
+	"front/meowth_alolan": {
+		"sig": "7b982cf0eb0706bc",
+		"status": "stale"
+	},
+	"front/meowth_galarian": {
+		"sig": "e5e41dc8630ceb06",
+		"status": "verified"
+	},
+	"front/meowth_plain": {
+		"sig": "292598177e9d236d",
+		"status": "verified"
+	},
+	"front/metapod": {
+		"sig": "1ec81daa865adf70",
+		"status": "verified"
+	},
+	"front/mew": {
+		"sig": "5ddc0192a88d00a3",
+		"status": "verified"
+	},
+	"front/mewtwo_armored": {
+		"sig": "5fd3cbd9a8b8e2fb",
+		"status": "verified"
+	},
+	"front/mewtwo_plain": {
+		"sig": "1f65838f66c4ea2a",
+		"status": "verified"
+	},
+	"front/miltank": {
+		"sig": "65b3a7bdf10b6800",
+		"status": "verified"
+	},
+	"front/mime_jr_": {
+		"sig": "1ed61dd96fe7802a",
+		"status": "verified"
+	},
+	"front/misdreavus": {
+		"sig": "1a988596085cc55d",
+		"status": "verified"
+	},
+	"front/mismagius": {
+		"sig": "46cd3b2bebda223a",
+		"status": "verified"
+	},
+	"front/moltres_galarian": {
+		"sig": "3a741244bc5aa1d9",
+		"status": "verified"
+	},
+	"front/moltres_plain": {
+		"sig": "126249305d5c86d4",
+		"status": "verified"
+	},
+	"front/mr__mime_galarian": {
+		"sig": "df94752a913437fd",
+		"status": "stale"
+	},
+	"front/mr__mime_plain": {
+		"sig": "93de9c9dba320ee2",
+		"status": "verified"
+	},
+	"front/mr__rime": {
+		"sig": "3e856c11ea381dbf",
+		"status": "verified"
+	},
+	"front/muk_alolan": {
+		"sig": "d52df86803acd5c4",
+		"status": "verified"
+	},
+	"front/muk_plain": {
+		"sig": "cb4ab70cad0bcdac",
+		"status": "verified"
+	},
+	"front/munchlax": {
+		"sig": "9c8ba18805ee4bd6",
+		"status": "verified"
+	},
+	"front/murkrow": {
+		"sig": "3cfaf104cde01f6c",
+		"status": "verified"
+	},
+	"front/natu": {
+		"sig": "0c6e8d2f7947ce62",
+		"status": "verified"
+	},
+	"front/nidoking": {
+		"sig": "8dd692ebd0a1faed",
+		"status": "verified"
+	},
+	"front/nidoqueen": {
+		"sig": "149578f655c1e0a4",
+		"status": "stale"
+	},
+	"front/nidoran_f": {
+		"sig": "e43d009b2899fd8b",
+		"status": "verified"
+	},
+	"front/nidoran_m": {
+		"sig": "0c4a5166e857231e",
+		"status": "verified"
+	},
+	"front/nidorina": {
+		"sig": "ee23b96056f3a7df",
+		"status": "verified"
+	},
+	"front/nidorino": {
+		"sig": "bf83783713430f27",
+		"status": "verified"
+	},
+	"front/ninetales_alolan": {
+		"sig": "ffd6b18d31a083ba",
+		"status": "verified"
+	},
+	"front/ninetales_plain": {
+		"sig": "faf422b272a271b4",
+		"status": "verified"
+	},
+	"front/noctowl": {
+		"sig": "e0ab22071140b892",
+		"status": "verified"
+	},
+	"front/octillery": {
+		"sig": "519cfa3401b5e410",
+		"status": "verified"
+	},
+	"front/oddish": {
+		"sig": "937e931e6940e6f1",
+		"status": "verified"
+	},
+	"front/omanyte": {
+		"sig": "93be191e4c88f6d4",
+		"status": "verified"
+	},
+	"front/omastar": {
+		"sig": "cba54e42e33c91c7",
+		"status": "verified"
+	},
+	"front/onix": {
+		"sig": "32fdb0973cd28c18",
+		"status": "verified"
+	},
+	"front/overqwil": {
+		"sig": "21950e8ef0de8545",
+		"status": "verified"
+	},
+	"front/paras": {
+		"sig": "f4ed6c746cc3896d",
+		"status": "verified"
+	},
+	"front/parasect": {
+		"sig": "29301423404b6217",
+		"status": "verified"
+	},
+	"front/perrserker": {
+		"sig": "75838e72e327590c",
+		"status": "verified"
+	},
+	"front/persian_alolan": {
+		"sig": "417d3f6fe2cdc714",
+		"status": "verified"
+	},
+	"front/persian_plain": {
+		"sig": "57969cea80d7f388",
+		"status": "stale"
+	},
+	"front/phanpy": {
+		"sig": "d24621bdd6ddd73b",
+		"status": "verified"
+	},
+	"front/pichu_plain": {
+		"sig": "c9be3892f8a6fbf3",
+		"status": "verified"
+	},
+	"front/pichu_spiky": {
+		"sig": "d715cbd18d45d886",
+		"status": "verified"
+	},
+	"front/pidgeot": {
+		"sig": "1e9a61cdb99825a8",
+		"status": "verified"
+	},
+	"front/pidgeotto": {
+		"sig": "de024378f014142c",
+		"status": "verified"
+	},
+	"front/pidgey": {
+		"sig": "2bdf6f45ea4eba5d",
+		"status": "verified"
+	},
+	"front/pikachu_chuchu": {
+		"sig": "fbe2fd2ee8ed83bf",
+		"status": "verified"
+	},
+	"front/pikachu_fly": {
+		"sig": "c9dc9292de095b7b",
+		"status": "verified"
+	},
+	"front/pikachu_pika": {
+		"sig": "2090f50742faf5ea",
+		"status": "verified"
+	},
+	"front/pikachu_plain": {
+		"sig": "fa78d3824b1e9467",
+		"status": "verified"
+	},
+	"front/pikachu_spark": {
+		"sig": "d0ef9007da4d5a15",
+		"status": "verified"
+	},
+	"front/pikachu_surf": {
+		"sig": "1e90041f7a2c376b",
+		"status": "verified"
+	},
+	"front/piloswine": {
+		"sig": "afa36dee75976662",
+		"status": "verified"
+	},
+	"front/pineco": {
+		"sig": "3ee55d352db6c699",
+		"status": "verified"
+	},
+	"front/pinsir": {
+		"sig": "c0e9ffe27b6b53f9",
+		"status": "verified"
+	},
+	"front/politoed": {
+		"sig": "855482fb2b57fbb6",
+		"status": "verified"
+	},
+	"front/poliwag": {
+		"sig": "5a558540c225e4c0",
+		"status": "verified"
+	},
+	"front/poliwhirl": {
+		"sig": "3c24ac394139322d",
+		"status": "verified"
+	},
+	"front/poliwrath": {
+		"sig": "5f60f8e70960070c",
+		"status": "verified"
+	},
+	"front/ponyta_galarian": {
+		"sig": "e7fd695ee0d9d0df",
+		"status": "verified"
+	},
+	"front/ponyta_plain": {
+		"sig": "84aacd020d52652f",
+		"status": "verified"
+	},
+	"front/porygon": {
+		"sig": "54104eb9215b0cf7",
+		"status": "verified"
+	},
+	"front/porygon2": {
+		"sig": "74ac80a2253d58bd",
+		"status": "verified"
+	},
+	"front/porygon_z": {
+		"sig": "d422659ccc560a40",
+		"status": "verified"
+	},
+	"front/primeape": {
+		"sig": "a213fb2a103fc457",
+		"status": "verified"
+	},
+	"front/psyduck": {
+		"sig": "dcf3cfebb3a0b18a",
+		"status": "verified"
+	},
+	"front/pupitar": {
+		"sig": "fe63981d54b78645",
+		"status": "verified"
+	},
+	"front/quagsire": {
+		"sig": "99ff3dfeb42a6ead",
+		"status": "verified"
+	},
+	"front/quilava": {
+		"sig": "39ab758745df0799",
+		"status": "stale"
+	},
+	"front/qwilfish_hisuian": {
+		"sig": "b8768a56b596b570",
+		"status": "verified"
+	},
+	"front/qwilfish_plain": {
+		"sig": "14779efc26f78328",
+		"status": "verified"
+	},
+	"front/raichu_alolan": {
+		"sig": "159caf5a42ba78e7",
+		"status": "verified"
+	},
+	"front/raichu_plain": {
+		"sig": "b9b769f95b4b3857",
+		"status": "verified"
+	},
+	"front/raikou": {
+		"sig": "d196564395bb0eeb",
+		"status": "verified"
+	},
+	"front/rapidash_galarian": {
+		"sig": "8bd798541931f385",
+		"status": "verified"
+	},
+	"front/rapidash_plain": {
+		"sig": "5d08b15b7770d5d3",
+		"status": "verified"
+	},
+	"front/raticate_alolan": {
+		"sig": "0032c19bafa62481",
+		"status": "verified"
+	},
+	"front/raticate_plain": {
+		"sig": "329cf48fd3d1fe96",
+		"status": "verified"
+	},
+	"front/rattata_alolan": {
+		"sig": "c9810890b2d5b521",
+		"status": "verified"
+	},
+	"front/rattata_plain": {
+		"sig": "837f89a18754f06e",
+		"status": "verified"
+	},
+	"front/remoraid": {
+		"sig": "635218f93e4c33ae",
+		"status": "verified"
+	},
+	"front/rhydon": {
+		"sig": "265e11ab384821b1",
+		"status": "verified"
+	},
+	"front/rhyhorn": {
+		"sig": "5e2bc142f66a1d99",
+		"status": "verified"
+	},
+	"front/rhyperior": {
+		"sig": "bd669af2ddee8220",
+		"status": "stale"
+	},
+	"front/sandshrew_alolan": {
+		"sig": "77de7c0ffb926fed",
+		"status": "verified"
+	},
+	"front/sandshrew_plain": {
+		"sig": "9071a7c854e8f417",
+		"status": "verified"
+	},
+	"front/sandslash_alolan": {
+		"sig": "451fcf17362f60c7",
+		"status": "verified"
+	},
+	"front/sandslash_plain": {
+		"sig": "12f785a9274c080a",
+		"status": "verified"
+	},
+	"front/scizor": {
+		"sig": "f7305c1db8d38b49",
+		"status": "verified"
+	},
+	"front/scyther": {
+		"sig": "033a821f74fe5f98",
+		"status": "verified"
+	},
+	"front/seadra": {
+		"sig": "f87d05e7bdffe2f5",
+		"status": "verified"
+	},
+	"front/seaking": {
+		"sig": "ba738631e8a5d431",
+		"status": "stale"
+	},
+	"front/seel": {
+		"sig": "410cf1b6be4b9831",
+		"status": "verified"
+	},
+	"front/sentret": {
+		"sig": "0907b12229a5f87a",
+		"status": "verified"
+	},
+	"front/shellder": {
+		"sig": "8ec3b2e69636a90a",
+		"status": "verified"
+	},
+	"front/shuckle": {
+		"sig": "4a760ee5aff2beed",
+		"status": "verified"
+	},
+	"front/sirfetch_d": {
+		"sig": "f375e8eac9f4dbfb",
+		"status": "verified"
+	},
+	"front/skarmory": {
+		"sig": "cfdc3cebac27efca",
+		"status": "verified"
+	},
+	"front/skiploom": {
+		"sig": "d733478baaa16222",
+		"status": "verified"
+	},
+	"front/slowbro_galarian": {
+		"sig": "74e4c9968c08b68a",
+		"status": "verified"
+	},
+	"front/slowbro_plain": {
+		"sig": "75f9887edb643ecf",
+		"status": "stale"
+	},
+	"front/slowking_galarian": {
+		"sig": "550bce5a225fc4ca",
+		"status": "verified"
+	},
+	"front/slowking_plain": {
+		"sig": "1cbe124e9f2ba5ea",
+		"status": "verified"
+	},
+	"front/slowpoke_galarian": {
+		"sig": "2fc6c8769854e180",
+		"status": "verified"
+	},
+	"front/slowpoke_plain": {
+		"sig": "c3dad62e67f4cae9",
+		"status": "verified"
+	},
+	"front/slugma": {
+		"sig": "1c2ee3bf6d0913c9",
+		"status": "verified"
+	},
+	"front/smeargle": {
+		"sig": "628a9196a592d0f0",
+		"status": "verified"
+	},
+	"front/smoochum": {
+		"sig": "22f74c3bbe3e868a",
+		"status": "verified"
+	},
+	"front/sneasel_hisuian": {
+		"sig": "11fa2fb8c81c98aa",
+		"status": "stale"
+	},
+	"front/sneasel_plain": {
+		"sig": "2db39f799b1fed33",
+		"status": "verified"
+	},
+	"front/sneasler": {
+		"sig": "7aea07ef2c817248",
+		"status": "verified"
+	},
+	"front/snorlax": {
+		"sig": "02459b9a43f43afd",
+		"status": "verified"
+	},
+	"front/snubbull": {
+		"sig": "0cba029b2a07ab7c",
+		"status": "verified"
+	},
+	"front/spearow": {
+		"sig": "08bac255fc78bb12",
+		"status": "verified"
+	},
+	"front/spinarak": {
+		"sig": "93ec97bfc1843bf1",
+		"status": "verified"
+	},
+	"front/squirtle": {
+		"sig": "a35b3fb6deeb4593",
+		"status": "verified"
+	},
+	"front/stantler": {
+		"sig": "78f4ea78f4409a52",
+		"status": "verified"
+	},
+	"front/starmie": {
+		"sig": "793fc1386971c510",
+		"status": "verified"
+	},
+	"front/staryu": {
+		"sig": "84a25c6cdb5cb157",
+		"status": "verified"
+	},
+	"front/steelix": {
+		"sig": "3631930066b87ca7",
+		"status": "verified"
+	},
+	"front/sudowoodo": {
+		"sig": "c9ff92b7bb0b755e",
+		"status": "verified"
+	},
+	"front/suicune": {
+		"sig": "725eba7c49254283",
+		"status": "verified"
+	},
+	"front/sunflora": {
+		"sig": "cea089e0acd6be03",
+		"status": "stale"
+	},
+	"front/sunkern": {
+		"sig": "001d6fc9f2fa12e4",
+		"status": "verified"
+	},
+	"front/swinub": {
+		"sig": "6cc9f11cc654bb4c",
+		"status": "verified"
+	},
+	"front/sylveon": {
+		"sig": "50177c886f3da221",
+		"status": "verified"
+	},
+	"front/tangela": {
+		"sig": "64d4447e51a9cb9b",
+		"status": "verified"
+	},
+	"front/tangrowth": {
+		"sig": "f58acf6eb8f324c1",
+		"status": "stale"
+	},
+	"front/tauros_paldean": {
+		"sig": "1beec99834ce750e",
+		"status": "verified"
+	},
+	"front/tauros_paldean_fire": {
+		"sig": "3811c0fd5937b779",
+		"status": "stale"
+	},
+	"front/tauros_paldean_water": {
+		"sig": "a06529652d32333c",
+		"status": "stale"
+	},
+	"front/tauros_plain": {
+		"sig": "4455fc7335e6dfbb",
+		"status": "verified"
+	},
+	"front/teddiursa": {
+		"sig": "05b8f87c4b02ac7a",
+		"status": "verified"
+	},
+	"front/tentacool": {
+		"sig": "d508edabf54e8839",
+		"status": "verified"
+	},
+	"front/tentacruel": {
+		"sig": "50e27ff83273fb94",
+		"status": "verified"
+	},
+	"front/togekiss": {
+		"sig": "def27201da027ee8",
+		"status": "verified"
+	},
+	"front/togepi": {
+		"sig": "3ec5d2f47266de15",
+		"status": "verified"
+	},
+	"front/togetic": {
+		"sig": "69bfcf1d0ebdf9f8",
+		"status": "verified"
+	},
+	"front/totodile": {
+		"sig": "fcb93e5c0a9af276",
+		"status": "verified"
+	},
+	"front/typhlosion_hisuian": {
+		"sig": "d3b260f55df1aec8",
+		"status": "verified"
+	},
+	"front/typhlosion_plain": {
+		"sig": "c1d312b133fd04bb",
+		"status": "verified"
+	},
+	"front/tyranitar": {
+		"sig": "756836a3863f8604",
+		"status": "verified"
+	},
+	"front/tyrogue": {
+		"sig": "6aae7139b658acce",
+		"status": "verified"
+	},
+	"front/umbreon": {
+		"sig": "35ec1b53f807ac70",
+		"status": "stale"
+	},
+	"front/unown_a": {
+		"sig": "c734c3ee87b604d3",
+		"status": "verified"
+	},
+	"front/unown_b": {
+		"sig": "b30ed9e58aea776e",
+		"status": "verified"
+	},
+	"front/unown_c": {
+		"sig": "d05be0708c3a69e6",
+		"status": "verified"
+	},
+	"front/unown_d": {
+		"sig": "33756192edd4d6b4",
+		"status": "verified"
+	},
+	"front/unown_e": {
+		"sig": "265dd85fb99e3cde",
+		"status": "verified"
+	},
+	"front/unown_exclamation": {
+		"sig": "9ec4d8af25238c73",
+		"status": "verified"
+	},
+	"front/unown_f": {
+		"sig": "0e6a6e76a1787df0",
+		"status": "verified"
+	},
+	"front/unown_g": {
+		"sig": "e9f76caf4cbbb596",
+		"status": "verified"
+	},
+	"front/unown_h": {
+		"sig": "0ce4c116c66ddb05",
+		"status": "verified"
+	},
+	"front/unown_i": {
+		"sig": "3aaf2a00e7d90999",
+		"status": "verified"
+	},
+	"front/unown_j": {
+		"sig": "d271fc664853e3d2",
+		"status": "verified"
+	},
+	"front/unown_k": {
+		"sig": "9126858b9bec5f0d",
+		"status": "verified"
+	},
+	"front/unown_l": {
+		"sig": "8f6cf6ac9dc5c6be",
+		"status": "verified"
+	},
+	"front/unown_m": {
+		"sig": "da40cf16e6b55adb",
+		"status": "verified"
+	},
+	"front/unown_n": {
+		"sig": "f7063c2c03bf2e2b",
+		"status": "verified"
+	},
+	"front/unown_o": {
+		"sig": "b441cbf78bc3a1ed",
+		"status": "verified"
+	},
+	"front/unown_p": {
+		"sig": "e01d2320ab090195",
+		"status": "verified"
+	},
+	"front/unown_q": {
+		"sig": "c10ba8ba5b2d5a41",
+		"status": "verified"
+	},
+	"front/unown_question": {
+		"sig": "886821ef54047a9c",
+		"status": "verified"
+	},
+	"front/unown_r": {
+		"sig": "60881d48b59e3900",
+		"status": "verified"
+	},
+	"front/unown_s": {
+		"sig": "78a2d1b00a386980",
+		"status": "verified"
+	},
+	"front/unown_t": {
+		"sig": "9d179d4e0630c585",
+		"status": "verified"
+	},
+	"front/unown_u": {
+		"sig": "50acae635a61a404",
+		"status": "verified"
+	},
+	"front/unown_v": {
+		"sig": "32f3c1da47c3fa0b",
+		"status": "verified"
+	},
+	"front/unown_w": {
+		"sig": "7dc0a126e606c54c",
+		"status": "verified"
+	},
+	"front/unown_x": {
+		"sig": "0ef1630d03f1ba4e",
+		"status": "verified"
+	},
+	"front/unown_y": {
+		"sig": "34eaacfdf790c788",
+		"status": "verified"
+	},
+	"front/unown_z": {
+		"sig": "4cb9812445e1239c",
+		"status": "verified"
+	},
+	"front/ursaluna_bloodmoon": {
+		"sig": "b331e5106d84ab50",
+		"status": "stale"
+	},
+	"front/ursaluna_plain": {
+		"sig": "deb8793d06ee66dc",
+		"status": "verified"
+	},
+	"front/ursaring": {
+		"sig": "79ab549c83f6756d",
+		"status": "stale"
+	},
+	"front/vaporeon": {
+		"sig": "6026cc85a2cb40f6",
+		"status": "stale"
+	},
+	"front/venomoth": {
+		"sig": "c564770488c60814",
+		"status": "stale"
+	},
+	"front/venonat": {
+		"sig": "774f391dd56f996d",
+		"status": "verified"
+	},
+	"front/venusaur": {
+		"sig": "396338a344c20eca",
+		"status": "verified"
+	},
+	"front/victreebel": {
+		"sig": "51f1e7957703cf18",
+		"status": "verified"
+	},
+	"front/vileplume": {
+		"sig": "1ef4e752f6277758",
+		"status": "verified"
+	},
+	"front/voltorb_hisuian": {
+		"sig": "e7469a8dd8b6bacf",
+		"status": "verified"
+	},
+	"front/voltorb_plain": {
+		"sig": "dcc7ff6b0a5e6114",
+		"status": "verified"
+	},
+	"front/vulpix_alolan": {
+		"sig": "7a9dde0248f70ac2",
+		"status": "verified"
+	},
+	"front/vulpix_plain": {
+		"sig": "b64d05e43e5e4876",
+		"status": "verified"
+	},
+	"front/wartortle": {
+		"sig": "54a1c9fa7427e26b",
+		"status": "verified"
+	},
+	"front/weavile": {
+		"sig": "1b1abf4d56ce0366",
+		"status": "stale"
+	},
+	"front/weedle": {
+		"sig": "ec7c0bb58c428cd2",
+		"status": "verified"
+	},
+	"front/weepinbell": {
+		"sig": "86b096d0a68387b1",
+		"status": "verified"
+	},
+	"front/weezing_galarian": {
+		"sig": "84dbf38f8318442c",
+		"status": "verified"
+	},
+	"front/weezing_plain": {
+		"sig": "13f0d5524c135083",
+		"status": "verified"
+	},
+	"front/wigglytuff": {
+		"sig": "63f95d714b1b8c6f",
+		"status": "verified"
+	},
+	"front/wobbuffet": {
+		"sig": "e7f6d0905bea5631",
+		"status": "verified"
+	},
+	"front/wooper_paldean": {
+		"sig": "24f4987b333ea69e",
+		"status": "verified"
+	},
+	"front/wooper_plain": {
+		"sig": "604bac6e7a38b922",
+		"status": "verified"
+	},
+	"front/wynaut": {
+		"sig": "3e210bfb68022033",
+		"status": "verified"
+	},
+	"front/wyrdeer": {
+		"sig": "409dad702598f1b6",
+		"status": "stale"
+	},
+	"front/xatu": {
+		"sig": "fe5fe3f97028f03b",
+		"status": "verified"
+	},
+	"front/yanma": {
+		"sig": "dc88e8729ed48ece",
+		"status": "verified"
+	},
+	"front/yanmega": {
+		"sig": "69a39e6b6128e448",
+		"status": "verified"
+	},
+	"front/zapdos_galarian": {
+		"sig": "a59034cd81dc84b4",
+		"status": "verified"
+	},
+	"front/zapdos_plain": {
+		"sig": "5c5f07553561107e",
+		"status": "verified"
+	},
+	"front/zubat": {
+		"sig": "722bc0c98d6debaa",
+		"status": "verified"
+	}
+}
