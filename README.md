@@ -35,12 +35,46 @@ example) stay opaque, so `restore.py` prints the sprites that still need a look.
    `python restore.py /path/to/polishedcrystal -crop -ps -alpha alpha`
    `-nopad` keeps the original frame size, `-list` only reports pending sprites.
 
-## dex
-Build showdown-compatible dex list from Polished data, including stats, types, abilities and formes.
-
-## learnset
-Build showdown-compatible move list + learnset data from polished.
+## update
+Sync the Showdown Polished Crystal mod with a Polished Crystal checkout. This
+replaces the old `dex.py` and `learnset.py` scripts and also keeps move data and
+the changelog in sync. The parsers live in `pcdata/`.
 
 ### Usage
-For each script, simply call it and point to the path of your Polished source directory:
-`python3 [script].py /path/to/polishedcrystal`
+`python3 update.py /path/to/polishedcrystal /path/to/data/mods/polishedcrystal`
+
+Without options it runs the whole chain:
+
+* `pokedex.ts` - base stats, types, abilities and the cosmetic formes (each forme
+  gets an `isCosmeticForme` entry naming its base species and forme, and the base
+  species lists it in `cosmeticFormes`/`formeOrder`). `// BST update`,
+  `// Types update` and `// Abilities update` mark the fields that differ from
+  the base game; `calcpatch.py` reads those markers.
+* `learnsets.ts` and `unique-moves.ts` - level-up, TM/HM, egg and unique wild
+  moves. Species are matched to their learnset and egg move tables through the
+  pointer tables (`base_stats.asm` include order), so aliases like
+  `raticate_alolan` -> `RaticatePlain` work.
+* `moves.ts` - base power, accuracy, type, pp, category and priority are synced.
+  Only those scalar fields are touched; callbacks, descriptions and comments are
+  left alone. Overrides that match the base game again are dropped, and the
+  `inherit: true` list of unchanged moves at the bottom is maintained
+  automatically. Moves that set their own base power in the game code, and
+  variable power moves, are reported instead of touched.
+* `changes/<version>.md` - the diff against the mod data before the run, one
+  file per Polished version.
+
+### Options
+* `--check` - report what would change and write nothing (exit code 1 if anything would change)
+* `--only dex,moves,learnsets,changelog` - run part of the chain
+* `--no-changelog`, `--changelog-dir DIR`
+* `--base DIR` - Showdown's `data/` directory (default: two levels above the mod)
+* `--json report.json` - also write the report as JSON
+
+`calcpatch.py` still reads `pokedex.ts` from its working directory: copy the
+mod's `pokedex.ts` (and Showdown's `pokedex-base.ts`) next to it to rebuild
+`calc-patch.ts`.
+
+The asm parsers understand the 3.2.x and 3.3.0 layouts (`db ... ; n BST` and the
+`bst` macro, `if DEF(FAITHFUL)` blocks, `if !DEF(FAITHFUL)`, shared evo/attack
+tables) and fail with a clear message instead of silently writing wrong data
+when Polished changes its data layout again.
