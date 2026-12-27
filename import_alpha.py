@@ -2,18 +2,19 @@ import os, sys
 from PIL import Image
 import restore
 
-# names used in the verified sprite collection that differ from get_psname()
+# alternate sprite names a collection may use, mapped to the get_psname() output
 ALIASES = {
-    'magikarpcalicoone': 'magikarpcalico1',
-    'magikarpcalicotwo': 'magikarpcalico2',
-    'magikarpcalicothree': 'magikarpcalico3',
-    'magikarpforeheadone': 'magikarpforehead1',
-    'magikarpforeheadtwo': 'magikarpforehead2',
-    'magikarpmaskone': 'magikarpmask1',
-    'magikarpmasktwo': 'magikarpmask2',
-    'pichu-spikyeared': 'pichuspiky',
-    'pichuspikyeared': 'pichuspiky',
+    'magikarpcalico1': 'magikarpcalicoone',
+    'magikarpcalico2': 'magikarpcalicotwo',
+    'magikarpcalico3': 'magikarpcalicothree',
+    'magikarpforehead1': 'magikarpforeheadone',
+    'magikarpforehead2': 'magikarpforeheadtwo',
+    'magikarpmask1': 'magikarpmaskone',
+    'magikarpmask2': 'magikarpmasktwo',
+    'pichuspiky': 'pichu-spikyeared',
+    'pichuspikyeared': 'pichu-spikyeared',
     'dudunsparcethreesegment': 'dudunsparce-threesegment',
+    'dudunsparcetwosegment': 'dudunsparce',
 }
 
 def collection_masks(image, width, height):

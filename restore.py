@@ -5,6 +5,17 @@ from PIL import Image
 CANVAS = 96
 MON_EXCEPTIONS = ['unown', 'magikarp', 'arbok', 'pikachu', 'pichu', 'dudunsparce']
 DEFAULT_ALPHA_DIR = 'alpha'
+# names used by the hand-made showdown sprite set
+SPRITE_NAMES = {
+    'magikarpcalico1': 'magikarpcalicoone',
+    'magikarpcalico2': 'magikarpcalicotwo',
+    'magikarpcalico3': 'magikarpcalicothree',
+    'magikarpforehead1': 'magikarpforeheadone',
+    'magikarpforehead2': 'magikarpforeheadtwo',
+    'magikarpmask1': 'magikarpmaskone',
+    'magikarpmask2': 'magikarpmasktwo',
+    'pichuspiky': 'pichu-spikyeared',
+}
 
 def get_psname(n):
     # forme parsing
@@ -36,6 +47,8 @@ def get_psname(n):
         n = 'dudunsparce'
     if n == 'dudunsparcethreesegment':
         n = 'dudunsparce-threesegment'
+    # formes that are numbered in the source but spelled out in showdown
+    n = SPRITE_NAMES.get(n, n)
     return n
 
 # --- source art ---
@@ -307,6 +320,17 @@ def main(argv):
                     print(f'name clash: {key} is written by {written[key]} and by {mon}')
                 written[key] = mon
                 image.save(f'sprites/{folder}/{name}.png')
+    if flags['write_sprites']:
+        removed = []
+        for folder in ['front', 'front-shiny', 'back', 'back-shiny']:
+            path = f'sprites/{folder}'
+            for file in sorted(os.listdir(path)):
+                if not file.endswith('.png') or f'{folder}/{file[:-4]}' in written:
+                    continue
+                os.remove(f'{path}/{file}')
+                removed.append(f'{folder}/{file}')
+        if removed:
+            print(f'removed {len(removed)} stale file(s) from sprites/: ' + ', '.join(removed))
     total = counts['verified'] + counts['stale'] + counts['auto']
     print(f"sprites: {total} (masks verified {counts['verified']}, stale {counts['stale']}, auto {counts['auto']})")
     if pending:
