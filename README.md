@@ -35,6 +35,25 @@ example) stay opaque, so `restore.py` prints the sprites that still need a look.
    `python restore.py /path/to/polishedcrystal -crop -ps -alpha alpha`
    `-nopad` keeps the original frame size, `-list` only reports pending sprites.
 
+### Item icons
+`-items` builds Showdown-compatible 24x24 item icons into `sprites/items/`:
+
+* `python restore.py /path/to/polishedcrystal -items` - every item icon (regular
+  and key items, exp candies, special items, apricorns, wings, and one
+  `tm_hm_<type>.png` per move type).
+* `python restore.py /path/to/polishedcrystal -items /path/to/data/mods/polishedcrystal`
+  - only items whose id is a key in that mod's `items.ts` (a mod directory or the
+  `items.ts` file itself; `-mod PATH` works too). Unmatched keys are reported.
+  This is useful because key items and other items without an in-battle function
+  are not in the Showdown mod.
+
+Colors come from the `.pal` files in `gfx/items/`; icons shared by several items
+(Potion, Antidote, vitamins, battle items, ...) are recolored per item. Background
+removal uses the same alpha store, keyed by icon art: masks live in
+`alpha/items/<icon>.png` and can be reviewed with
+`python alpha_editor.py /path/to/polishedcrystal -items`. `-list` also works in
+item mode.
+
 ## update
 Sync the Showdown Polished Crystal mod with a Polished Crystal checkout. This
 replaces the old `dex.py` and `learnset.py` scripts and also keeps move data and

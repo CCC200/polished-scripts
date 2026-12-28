@@ -8,12 +8,13 @@ HELP = ('click: toggle white region    left drag: erase    right drag: restore\n
         'a: auto mask    l: load stored mask    s: save + next    n/p: next/prev    q: quit')
 
 class AlphaEditor:
-    def __init__(self, root, source_dir, alpha_dir, review_all=False):
+    def __init__(self, root, source_dir, alpha_dir, review_all=False, items=False, source_root=None):
         self.root = root
         self.source_dir = source_dir
+        self.source_root = source_root or source_dir
         self.alpha_dir = alpha_dir
         self.manifest = restore.load_manifest(alpha_dir)
-        self.items = self.build_queue(review_all)
+        self.items = self.build_queue(review_all, items)
         self.index = 0
         self.current = None
         self.photo = None
@@ -39,7 +40,9 @@ class AlphaEditor:
         root.bind('<Escape>', lambda event: root.destroy())
         self.load_item()
 
-    def build_queue(self, review_all):
+    def build_queue(self, review_all, items_mode=False):
+        if items_mode:
+            return self.build_item_queue(review_all)
         # sprites without a reviewed mask for their current art come first
         items = []
         for mon in sorted(next(os.walk(self.source_dir))[1]):
@@ -52,6 +55,23 @@ class AlphaEditor:
                 if status != 'verified' or review_all:
                     items.append({'mon': mon, 'kind': kind, 'shades': shades, 'colors': colors, 'status': status})
         return items
+
+    def build_item_queue(self, review_all):
+        # item icons share art between items, so the queue is keyed by icon art
+        queue = []
+        seen = set()
+        for entry in restore.load_item_catalog(self.source_root):
+            icon = entry['icon']
+            if icon in seen:
+                continue
+            seen.add(icon)
+            path = os.path.join(self.source_root, 'gfx', 'items', icon + '.png')
+            shades = restore.to_shades(Image.open(path))
+            status = restore.mask_status(self.manifest, self.alpha_dir, icon, 'items', shades)
+            if status != 'verified' or review_all:
+                queue.append({'mon': icon, 'kind': 'items', 'shades': shades,
+                              'colors': entry['colors'], 'status': status})
+        return queue
 
     def load_item(self):
         self.canvas.delete('all')
@@ -192,18 +212,22 @@ class AlphaEditor:
 
 def main(argv):
     if len(argv) < 2:
-        print('Usage: python alpha_editor.py /path/to/polishedcrystal [-alpha DIR] [-all]')
+        print('Usage: python alpha_editor.py /path/to/polishedcrystal [-alpha DIR] [-all] [-items]')
         sys.exit(1)
-    source_dir = argv[1] + '/gfx/pokemon/'
+    source_root = argv[1]
+    source_dir = source_root + '/gfx/pokemon/'
     flags = restore.get_flags(argv)
     root = tk.Tk()
     root.title('Alpha Editor')
-    editor = AlphaEditor(root, source_dir, flags['alpha_dir'], '-all' in argv)
+    editor = AlphaEditor(root, source_dir, flags['alpha_dir'], '-all' in argv,
+                         flags['items'], source_root)
     if not editor.items:
         root.destroy()
-        print('all sprites have a verified alpha mask')
+        print('all item icons have a verified alpha mask' if flags['items']
+              else 'all sprites have a verified alpha mask')
         return
-    print(f'{len(editor.items)} sprite(s) in the review queue')
+    noun = 'item icon' if flags['items'] else 'sprite'
+    print(f'{len(editor.items)} {noun}(s) in the review queue')
     root.mainloop()
 
 if __name__ == '__main__':
